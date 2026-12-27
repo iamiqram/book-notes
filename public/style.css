@@ -1,0 +1,54 @@
+body {
+    font-family: system-ui, sans-serif;
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+    background: #f4f1ff;
+}
+
+h1 { color: #4b32a8; }
+
+article {
+    display: flow-root;
+    background: white;
+    border-left: 6px solid #7c5cff;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 20px;
+}
+
+article img {
+    float: left;
+    width: 110px;
+    margin-right: 20px;
+}
+
+input, textarea {
+    padding: 8px;
+    margin: 4px 0;
+    background: #9e8fd2;
+    color: white;
+    cursor: pointer;
+}
+
+button {
+    padding: 8px 14px;
+    background: none;
+    border-radius: 6px;
+    background: #8a75d5;
+    color: white;
+    cursor: pointer;
+}
+
+.sort {
+    margin: 20px 0;
+}
+
+.sort a {
+    color: #b6aade;
+    font-weight: 600;
+}
+
+.sort a:hover{
+    text-decoration: underline;
+}
